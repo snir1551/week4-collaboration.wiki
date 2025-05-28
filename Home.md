@@ -79,6 +79,10 @@ git push
 ```
 - https://github.com/snir1551/week4-collaboration/commit/7af83de4809c3ea30554f017959b2a48ada57473
 
+
+## git log graph
+![image](https://github.com/user-attachments/assets/12fb016f-f9c1-4893-a9f6-d2813ec6dffd)
+
 ## Added `REFLECTION.md`:
 - What was the most challenging Git concept this week?
 	1. the most challenging concept was understanding the Rebase concept and when its best to use it and how exactly.
