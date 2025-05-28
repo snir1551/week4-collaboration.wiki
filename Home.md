@@ -1,7 +1,7 @@
 ******
 
-<details>
-<summary>Week 4 Summary Task – GitHub Collaboration Simulation </summary>
+
+# Week 4 Summary Task – GitHub Collaboration Simulation
 <br />
 
 ## Overview
@@ -96,7 +96,7 @@ and also make the work faster and more efficient by allowing each of the collabo
 	2. we accidently commited and pushed to the wrong branch, and we fixed it by using git reset --hard HEAD~1
 
 
-</details>
+
 
 
 ******
